@@ -1,0 +1,63 @@
+/* правильный порядок стилей написан в коментариях */
+/* глобальные стили */
+:root {
+  --color-brand: red;
+  --color-brand-dark: gray;
+}
+/* можно и цвет и текст в константу или в заговолок */
+ul {
+  list-style-type: none;
+}
+body {
+  color: var(--color-brand-dark);
+}
+/* стили конопок */
+.hero-title {
+  border: 4px solid var(--color-brand);
+}
+p {
+  border: 6px solid yellowgreen;
+}
+.main-section > h2 {
+  border: 1px solid var(--color-brand);
+}
+/* стили ссылок */
+.main-section > ul {
+  border: 4px solid black;
+}
+.main-section > p {
+  border: 8px solid blue;
+}
+.button {
+  color: aliceblue;
+  background-color: var(--color-brand);
+  border: 2px solid var(--color-brand);
+  border-radius: 8px;
+  cursor: pointer;
+}
+/* стили текста */
+.button:hover {
+  color: var(--color-brand);
+  background-color: transparent;
+}
+.button:active {
+  background-color: black;
+}
+/* anything else  .button:focus */
+.link {
+  color: aliceblue;
+}
+.link:hover {
+  color: black;
+}
+.hero-title .accent {
+  color: brown;
+  /* rgba  */
+}
+.advengest-list {
+  background-color: green;
+  color: yellow;
+}
+.section-title {
+  color: darkgreen;
+}
