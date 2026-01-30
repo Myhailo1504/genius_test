@@ -1,215 +1,480 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Сучасна пекарня</title>
-
-    <style>
-      h1 {
-        background-color: blueviolet;
-      }
-    </style>
-
-    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
   </head>
   <body>
-    <header>
-      <nav>
-        <a href="./index.html">
-          <img
-            src="https://picsum.photos/id/237/200/300"
-            alt="Логотип сучасної пекарні"
-          />
-        </a>
-        <ul>
-          <li><a class="link" href="#tradision-section">Наші традиції</a></li>
-          <li><a class="link" href="#cookers-section">Шеф-кухарі</a></li>
-          <li><a class="link" href="#formats-section">Формати</a></li>
-          <li><a class="link" href="#contact-section">Контакти</a></li>
-        </ul>
-      </nav>
-      <button class="button" type="button">Замовити дзвінок</button>
+    <header class="header">
+      <div class="container">
+        <div class="header__container">
+          <nav class="header__nav">
+            <a href="/">
+              <img
+                src="./images/лого.png"
+                class="header__logo-shopbakery"
+                alt="Логотип сучасної пекарні"
+              />
+            </a>
+            <ul class="header__menu">
+              <li>
+                <a class="link" href="#tradision-section">Наші традиції</a>
+              </li>
+              <li>
+                <a class="link" href="#chefs-section">Шеф-кухарі</a>
+              </li>
+              <li>
+                <a class="link" href="#formats-section">Формати</a>
+              </li>
+              <li>
+                <a class="link" href="#contact-section">Контакти</a>
+              </li>
+            </ul>
+          </nav>
+          <button class="header__button button modal-btn-open" type="button">
+            Замовити дзвінок
+          </button>
+          <button class="header__burger menu-btn-open" type="button">
+            <li>
+              <a href="#">
+                <svg  width="24" height="24">
+                  <use href="./images/sprite.svg#icon-menu"></use>
+                </svg>
+              </a>
+            </li>
+          </button>
+          <div class="mobile-menu ">
+            <img src="./images/лого.png" class="mobile-menu__logo-shopbakery" alt="Логотип сучасної пекарні" />
+            </a>
+            <ul class="mobile-menu__menu">
+              <li>
+                <a class="link__mobile-menu " href="#tradision-section">Наші традиції</a>
+              </li>
+              <li>
+                <a class="link__mobile-menu" href="#chefs-section">Шеф-кухарі</a>
+              </li>
+              <li>
+                <a class="link__mobile-menu" href="#formats-section">Формати</a>
+              </li>
+              <li>
+                <a class="link__mobile-menu" href="#contact-section">Контакти</a>
+              </li>
+            </ul>
+              <button class="mobile-menu__btn-close menu-btn-close" type="button">
+                <li>
+                  <a href="#">
+                    <svg width="24" height="24">
+                      <use href="./images/sprite.svg#icon-cross"></use>
+                    </svg>
+                  </a>
+                </li>
+              </button>
+          </div>
+        </div>
+      </div>
     </header>
-    <!-- <table>  
-      <thead>
-        <tr>
-          <th>No</th>
-          <th>Full name</th>
-          <th>Postion</th>
-          <th>Salary</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>1</td>
-          <td>Founder Microsoft</td>
-          <td>Bill Geits</td>
-          <td rowspan="2">1000$</td>
-        </tr>
-        <tr>
-          <td>2</td>
-          <td>Founder Microsoft</td>
-          <td rowspan="3">Bill Geits</td>
-           <td>1000$</td> 
-        </tr>
-        <tr>
-          <td>3</td>
-          <td>Founder Microsoft</td>
-           <td>Bill Geits</td> 
-          <td>1000$</td>
-        </tr>
-        <tr>
-          <td>4</td>
-          <td>Founder Microsoft</td>
-           <td>Bill Geits</td> 
-          <td>1000$</td>
-        </tr>
-      </tbody>
-      <tfoot>
-        <tr>
-          <td>end</td>
-          <td>#3</td>
-          <td></td>
-          <td>4000$</td>
-        </tr>
-      </tfoot>
-    </table> -->
     <main>
-      <section>
-        <h1 class="hero-title"><span class="accent">Сучасна</span> пекарня</h1>
+      <section class="hero-section">
+        <div class="container">
+          <h1 class="hero-section__title">
+            <span class="text-brand">Сучасна</span> пекарня
+          </h1>
+          <button class="hero-section__button button modal-btn-open" type="button">
+            Замовити дзвінок
+          </button>
+        </div>
       </section>
-      <section class="main-section" id="tradision-section">
-        <ul class="advengest-list">
-          <li>Великий попит ринку</li>
-          <li>Доступні за бюджетом формати</li>
-          <li>Досвідчена управлінська команда</li>
-        </ul>
-        <h2 class="section-title">Новий формат традицій</h2>
-        <p>
-          <span>shop bakery</span> - це пекарня, яка взяла все найкраще, ш
-          зберегла смак традиціонної випічки та натуральність інґрадієнтів.
-        </p>
-        <p>
-          Ми працюємо як найвідоміші мережі-
-          <span>5 хвилин і замовлення готове</span>. А ще у наших пекарень
-          стильний дизайн та висока якість обслуговування.
-        </p>
+      <section class="advenges-section">
+        <div class="container">
+          <h2 class="visually-hidden">Наші переваги</h2>
+          <ul class="advenges-section__list">
+            <li class="advenges-section__item">Великий попит ринку</li>
+            <li class="advenges-section__item">Доступні за бюджетом формати</li>
+            <li class="advenges-section__item">Досвідчена управлінська команда</li>
+          </ul>
+        </div>
       </section>
-      <section id="cookers-section">
-        <h2 class="section-title">Наші найкращі шеф-кухарі</h2>
-        <ul>
-          <li>
-            <article>
-              <h3>Настя</h3>
-              <p>Привіт, я Настя!</p>
-              <p>Вже 10 років, , я втілюю у життя цікаві та смачні ідеї.</p>
-              <p>Я випічу для вас найсмачніщі вироби!</p>
-            </article>
-          </li>
-          <li>
-            <article>
-              <h3>Влад</h3>
-              <p>Привіт, я Влад!</p>
+      <section class="traditions-section section" id="tradision-section">
+        <div class="container">
+          <div class="traditions-section__container">
+            <div class="traditions-section__content">
+              <h2 class="traditions-section__title section-title">
+                Новий формат традицій
+              </h2>
               <p>
-                Мій кодитерський стаж вже 18 років. SHOP BEKERY - це наша любов,
-                з якою ми ділимось кожен раз з Вами через нашу випічку!
+                <span class="text-brand text-bold text-uppercase">shop bakery</span> - це пекарня,
+                яка взяла все найкраще, ш зберегла смак традиціонної випічки та
+                натуральність інґрадієнтів.
               </p>
-              <p>Я зроблю для вас унікальну начинку на будь який смак</p>
-            </article>
-          </li>
-        </ul>
+              <p class="traditions-section__text traditions-section__text--limited">
+                Ми працюємо як найвідоміші мережі-
+                <span class="text-brand text-bold">5 хвилин і замовлення готове</span>. А ще у
+                наших пекарень стильний дизайн та висока якість обслуговування.
+              </p>
+            </div>
+            <img class="traditions-section__image"
+              
+            src="./images/baker-man.png"
+              alt="Чоловік тримає хліб в руках"
+            />
+          </div>
+        </div>
       </section>
-      <section id="formats-section">
-        <h2 class="section-title">Формати</h2>
-        <ul>
-          <li>
-            <article>
-              <h3 lang="en">Walrus</h3>
-            </article>
-          </li>
-          <li>
-            <article>
-              <h3 lang="en">Horseshoe</h3>
-            </article>
-          </li>
-          <li>
-            <article>
-              <h3 lang="en">Handlebar</h3>
-            </article>
-          </li>
-        </ul>
+      <section class="chefs-section section" id="chefs-section">
+        <div class="container">
+          <h2 class="chefs-section__title section__title section__title--centered">
+            Наші найкращі <br> <span class="text-brand-dark">шеф-кухарі</span>
+          </h2>
+          <ul class="chefs-section__list">
+            <li class="chefs-section__item">
+              <article class="chef-card">
+                <img
+                  class="chef-card__photo"
+                  src="/images/женщина повар.png"
+                  alt="Настя-кухар"
+                />
+                <div>
+                  <h3 class="chef-card__title">Настя</h3>                  
+                    <p class="chef-card__text">Привіт, я Настя!</p>
+                    <p class="chef-card__text">
+                      Вже 10 років, , я втілюю <br />
+                      у життя цікаві та смачні ідеї.
+                    </p>
+                    <p class="chef-card__text">
+                      Я випічу для вас <br />
+                      найсмачніщі вироби!
+                    </p>                 
+                </div>
+              </article>
+            </li>
+            <li class="chefs-section__item">
+              <article class="chef-card">
+                <img
+                  class="chef-card__photo"
+                  src="/images/мужчина повар.png"
+                  alt="Влад кухар"
+                />
+                <div>
+                  <h3 class="chef-card__title">Влад</h3>
+                    <p class="chef-card__text">Привіт, я Влад!</p>
+                    <p class="chef-card__text">
+                      Мій кодитерський стаж вже 18 років. SHOP BEKERY - це наша
+                      любов, з якою ми ділимось кожен раз з Вами через нашу
+                      випічку!
+                    </p>
+                    <p class="chef-card__text">Я зроблю для вас унікальну начинку на будь який смак</p>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
       </section>
-      <section id="contact-section">
-        <h2 class="section-title">Приєднуйтесь до мережі пекарень</h2>
+      <section class="formats-section section" id="formats-section">
+        <div class="container">
+          <h2 class="formats-section__title section__title section__title--centered">Формати</h2>
+          <div class="formats-section__slider">
+            <button class="formats-section__button carousel-button prev" type="button">
+              <svg width="22" height="22">
+                <use href="./images/sprite.svg#icon-left"></use>
+              </svg>
+            </button>
+            <div class="formats-section__container swiper-container">
+            <ul class="swiper-wrapper">
+              <li class="formats-section__list swiper-slide">
+                <article class="format-card">
+                  <img class="format-card__image" src="./images/Walrus.png" alt="Walrus format">
+                  <h3 class="format-card__title" lang="en">Walrus</h3>
+                  <div class="format-card__text">
+                    <p>Площа: до 120 м2</p>
+                    <p>Меню: розширене меню</p>
+                    <p>
+                      Штат: 2 продавці-касири, 2 пекарі, 2 помічники пекаря,
+                      офіціанти-різнороби
+                    </p>
+                    <p>Посадкові місця: є</p>
+                  </div>
+                </article>
+              </li>
+              <li class="swiper-slide">
+                <article class="format-card">
+                  <img class="format-card__image" src="./images/Horseshoe.png" alt="Horseshoe format">
+                  <h3 class="format-card__title" lang="en">Horseshoe</h3>
+                  <div class="format-card__text">
+                    <p>Площа: до 25 м2</p>
+                    <p>Меню: найпопулярніші позиції меню</p>
+                    <p>Штат: 2 продавці-касири, 2 пекарі, і помічник пекаря</p>
+                    <p>Посадкові місця: відсутні</p>
+                  </div>
+                </article>
+              </li>
+              <li class="swiper-slide">
+                <article class="format-card">
+                  <img class="format-card__image" src="./images/Handlaber.png" alt="Handlebar format">
+                  <h3 class="format-card__title" lang="en">Handlebar</h3>
+                  <div class="format-card__text">
+                    <p>Площа: до 15 м2</p>
+                    <p>Меню: найпопулярніші позиції меню</p>
+                    <p>Штат: 1 продавуць, 1 пекар, 1 помічник пекаря</p>
+                    <p>Посадкові місця: відсутні</p>
+                  </div>
+                </article>
+              </li>
+              <li class="swiper-slide">
+                <article class="format-card">
+                  <img class="format-card__image" src="./images/Walrus.png" alt="Walrus format">
+                  <h3 class="format-card__title" lang="en">Walrus</h3>
+                  <div class="format-card__text">
+                    <p>Площа: до 120 м2</p>
+                    <p>Меню: розширене меню</p>
+                    <p>
+                      Штат: 2 продавці-касири, 2 пекарі, 2 помічники пекаря,
+                      офіціанти-різнороби
+                    </p>
+                    <p>Посадкові місця: є</p>
+                  </div>
+                </article>
+              </li>
+              <li class="swiper-slide">
+                <article class="format-card">
+                  <img class="format-card__image" src="./images/Horseshoe.png" alt="Horseshoe format">
+                  <h3 class="format-card__title" lang="en">Horseshoe</h3>
+                  <div class="format-card__text">
+                    <p>Площа: до 25 м2</p>
+                    <p>Меню: найпопулярніші позиції меню</p>
+                    <p>Штат: 2 продавці-касири, 2 пекарі, і помічник пекаря</p>
+                    <p>Посадкові місця: відсутні</p>
+                  </div>
+                </article>
+              </li>
+              <li class="swiper-slide">
+                <article class="format-card">
+                  <img class="format-card__image" src="./images/Handlaber.png" alt="Handlebar format">
+                  <h3 class="format-card__title" lang="en">Handlebar</h3>
+                  <div class="format-card__text">
+                    <p>Площа: до 15 м2</p>
+                    <p>Меню: найпопулярніші позиції меню</p>
+                    <p>Штат: 1 продавуць, 1 пекар, 1 помічник пекаря</p>
+                    <p>Посадкові місця: відсутні</p>
+                  </div>
+                </article>
+              </li>
+            </ul>
+            <div class="pagination">
+              <span class="pagination__button"></span>
+              <span class="pagination__button"></span>
+              <span class="pagination__button"></span>
+              <span class="pagination__button"></span>
+            </div>
+            </div>
+            <button class="formats-section__button carousel-button next" type="button">
+              <svg width="22" height="22">
+                <use href="./images/sprite.svg#icon-left"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="contact-section section" id="contact-section">
+        <div class="container">
+          <div class="contact-section__container">
+            <div class="contact-section__form">
+              <h2 class="contact-section__title section__title">
+                Приєднуйся до мережі пекарень
+              </h2>
+              <p>Заповни форму, щоб ми зв'язались з тобою</p>
+              <form  name="contact-form" autocomplete="off">
+                <div class="contact-section__form-field input">
+                  <label class="input__label visually-hidden" for="user-name"
+                    >Ім'я</label
+                  >
+                  <input
+                    class="input__control"
+                    type="text"
+                    id="user-name"
+                    placeholder="Ім'я"
+                    required
+                  />
+                </div>
+
+                <div class="contact-section__form-field input">
+                  <label class="input__label visually-hidden" for="user-tel"
+                    >Телефон</label
+                  >
+                  <input
+                    class="input__control"
+                    type="tel"
+                    name="user-tel"
+                    id="user-tel"
+                    placeholder="Телефон"
+                    required
+                  />
+                </div>
+
+                <div class="contact-section__form-field input">
+                  <label class="input__label visually-hidden" for="user-email"
+                    >Електронна пошта</label
+                  >
+                  <input
+                    class="input__control"
+                    type="email"
+                    name="user-email"
+                    id="user-email"
+                    placeholder="email"
+                    required
+                  />
+                </div>
+
+                <button class="contact-section__button button" type="submit">
+                  Замовити дзвінок
+                </button>
+                <p class="form-terms">
+                  Натискаючи на кнопку я погоджуюсь з
+                  <a class="form-terms__link" href="#"
+                    >політикою конфеденційності</a
+                  >
+                </p>
+              </form>
+            </div>
+            <iframe
+              class="contact-section__map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d44386.6024765466!2d8.95070630793458!3d45.94803311828078!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47842ffe34fb4403%3A0x895730726303bc4d!2sHotel%20Campione!5e0!3m2!1sru!2sch!4v1766270848601!5m2!1sru!2sch"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
       </section>
     </main>
-    <footer>
-      <nav>
-        <!-- <a href="#"> 
-          <img
-            src="./images/Знімок екрана 2025-12-13 о 04.29.40.png"
-            alt="Знімок екрану"
-          />
-        </a>-->
-        <ul>
-          <li><a href="#">Наші традиції</a></li>
-          <li><a href="#">Шеф-кухарі</a></li>
-          <li><a href="#">Формати</a></li>
-          <li><a href="#">Контакти</a></li>
-        </ul>
-      </nav>
-      <address>
-        <ul>
-          <li><a href="tel: number phone"> number fhone></a></li>
-          <li><a href="mailto:gmail"> gmail</a></li>
-          <li>
-            <a href="ссылка на код" target="_blank"
-              >. что бы открывало на другой стпанице в браузере adress shop
-            </a>
-          </li>
-          <li>
-            <a href="#">
-              <!-- ссылки на социальные приложения -->
-            </a>
-          </li>
-          <li>
-            <a href="#">
-              <!-- ссылки на социальные приложения -->
-            </a>
-          </li>
-        </ul>
-        <a href="#" target="_blank">Полытика конфенцыйносты</a>
-        <p>Спецсимвол 2022 Дані захищені</p>
-      </address>
-    </footer>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__container">
+          <nav class="footer__nav">
+            <div class="footer__logo">
+              <a href="#">
+                <img src="./images/лого.png" alt="Знімок екрану" />
+              </a>
+            </div>
+            <ul class="footer__menu">
+              <li>
+                <a class="link" href="#tradision-section">Наші традиції</a>
+              </li>
+              <li><a class="link" href="#chefs-section">Шеф-кухарі</a></li>
+              <li><a class="link" href="#formats-section">Формати</a></li>
+              <li><a class="link" href="#contact-section">Контакти</a></li>
+            </ul>
+          </nav>
+          <address class="footer__address">
+            <div class="footer__address-contacts">
+              <ul class="footer__address-list">
+                <li>
+                  <a class="footer__address-link" href="tel:+380986177951">+380986177951></a>
+                </li>
+                <li>
+                  <a class="footer__address-link" href="mailto:shopbakery@gmail.com">shopbakery@gmail.com</a>
+                </li>
+                <li>
+                  <a class="footer__address-link" href="https://share.google/9YZQnmYI2fTeR8fYW" target="_blank">
+                    вулиця Степана Рудницького 3/7, м. Київ, Україна
+                  </a>
+                </li>
+              </ul>
+              <div class="footer-addrees-div">
+                <a href="#">
+                  <svg class="footer__address-icon" width="32" height="32">
+                    <use href="./images/sprite.svg#icon-facebook"></use>
+                  </svg>
+                </a>
+                <a href="#">
+                  <svg class="footer__address-icon" width="32" height="32">
+                    <use href="./images/sprite.svg#icon-instaram"></use>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="footer__address-info">
+              <a class="footer__address-copyrightpolit" href="#" target="_blank"
+                >Політика конфіденційності</a
+              >
+              <p class="footer__address-copyright">&copy; 2022 Дані захищені</p>
+            </div>
+          </address>
+        </div>
+      </div>
+    </footer> 
+    <div class="backdrop is-hidden">
+      <div class="modal">
+        <button class="modal__btn-close modal-btn-close" type="button">
+          <a href="#">
+            <svg width="24" height="24">
+              <use href="./images/sprite.svg#icon-cross"></use>
+            </svg>
+          </a>
+        </button>
+        <h2>Замовти дзвінок</h2>
+        <p>Залишіть заявку та наш спеціалшст зв'яжеться з Вами!</p>
+        <form name="modal-form" autocomplete="off">
+          <div class="modal__form-field input">
+            <label class="input__label visually-hidden" for="user-name"
+              >Ім'я</label
+            >
+            <input
+              class="input__control"
+              type="text"
+              id="user-name"
+              placeholder="Ім'я"
+              required
+            />
+          </div>
+
+          <div class="modal__form-field input">
+            <label class="input__label visually-hidden" for="user-tel"
+              >Телефон</label
+            >
+            <input
+              class="input__control"
+              type="tel"
+              name="user-tel"
+              id="user-tel"
+              placeholder="Телефон"
+              required
+            />
+          </div>
+
+          <div class="modal__form-field input">
+            <label class="input__label visually-hidden" for="user-email"
+              >Електронна пошта</label
+            >
+            <input
+              class="input__control"
+              type="email"
+              name="user-email"
+              id="user-email"
+              placeholder="Електонна пошта"
+              required
+            />
+          </div>
+          <button class="modal__button button" type="submit">
+            Замовити дзвінок
+          </button>
+          <p class="form-terms">
+            Натискаючи на кнопку я погоджуюсь з
+            <a class="form-terms-link" href="#">політикою конфеденційності</a>
+          </p>
+        </form>
+      </div>
+    </div>
+    <script src="/js/modal.js"></script>
+    <script src="./js/mobile-menu.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="./js/formats-slider.js"></script>
   </body>
 </html>
-
-<iframe
-  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d44386.6024765466!2d8.95070630793458!3d45.94803311828078!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47842ffe34fb4403%3A0x895730726303bc4d!2sHotel%20Campione!5e0!3m2!1sru!2sch!4v1766270848601!5m2!1sru!2sch"
-  width="600"
-  height="450"
-  style="border: 0"
-  allowfullscreen=""
-  loading="lazy"
-  referrerpolicy="no-referrer-when-downgrade"
-></iframe>
-<iframe
-  width="560"
-  height="315"
-  src="https://www.youtube.com/embed/i2YCoicBL4g?si=zXQv1xKjuI9APXMv"
-  title="YouTube video player"
-  frameborder="0"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-  referrerpolicy="strict-origin-when-cross-origin"
-  allowfullscreen
-></iframe>
-<audio controls>
-  <source src="./videoaudio/Callista - Швея.mp3" />
-</audio>
-<video controls>
-  <source src="./videoaudio/IMG_4649.MOV" />
-</video>
-<!-- c помощью комманд + кнопка D = сразу много компонентов можно менять -->
+<!-- srcset="./images/baker-man.png 1x, ./images/baker-man@2x.png 2x" - это нужно что бы меня качевство фотографии, чем больше фотография, тем хуже она отображаеться. А эьа функция увеличивает картирнку пропорцианально размеру-->

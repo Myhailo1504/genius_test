@@ -1,0 +1,24 @@
+.link {
+    color: var(--color-primary-light);
+    text-decoration: none;
+    transition: color 0.3s;
+
+    &:hover {
+        color: var(--color-brand-normal);
+    }
+
+    &__mobile-menu {
+        color: var(--color-primary-dark);
+        text-decoration: none;
+        transition: color 0.3s;
+        padding-bottom: 15px;
+        top: auto;
+        left: 20px;
+
+    }
+
+    &__mobile-menu:hover {
+        color: var(--color-brand-normal);
+    }
+}
+

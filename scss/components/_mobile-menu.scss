@@ -1,0 +1,67 @@
+.mobile-menu {
+    position: fixed;
+    top: 20px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 350px;
+    background-color: var(--color-primary-light);
+    transform: translateX(100%);
+    transition: transform 0.3s;
+
+
+   &.is-open {
+    position: relative;
+    transform: translateX(-22%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    padding: 20px;
+    width: 70%;
+    
+    }
+
+
+    &.is-open::before {
+        position: absolute;
+        background-repeat: no-repeat;
+        content: "";
+        background-size: contain;
+        background-image: url(/images/багет\ левый.png);
+        transform: rotate(1deg);
+        top: 226px;
+        right: 313px;
+        width: 178px;
+        height: 124px;
+        
+    }
+    
+    &.is-open::after {
+        position: absolute;
+        background-repeat: no-repeat;
+        content: "";
+        background-size: contain;
+        background-image: url(/images/багет\ правый.png);
+        transform: rotate(298deg);
+        top: 221px;
+        right: -10%;
+        width: 159px;
+        height: 110px;
+    }
+
+    &__btn-close {
+       position: absolute;
+       top: 16px;
+       right: 24px; 
+    }
+
+    &__logo-shopbakery {
+        position: absolute;
+        top: 0px;
+        left: 0px;
+    }
+   
+}
+

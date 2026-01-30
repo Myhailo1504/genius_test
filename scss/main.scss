@@ -1,0 +1,80 @@
+/* шрифты */
+@import './utilits/fonts';
+
+/* variables */
+@import './utilits/variables';
+
+/* Base */
+@import './utilits/base.scss';
+
+// utils
+@import './utilits/utils.scss';
+
+// texts
+@import './utilits/texsts';
+
+// mixins
+@import './utilits/mixins';
+
+/* main-section */
+@import './utilits/main-section';
+
+// section-title
+@import './utilits/section';
+
+// conteiner
+@import './utilits/conteiner';
+
+// form-terms
+@import './components/form-terms';
+
+/* buttons */
+@import './components/buttons';
+
+/* link section */
+@import './components/links';
+
+/* header */
+@import './layotus/header-section';
+
+// mobile-menu
+@import './components/mobile-menu';
+
+/* hero-section */
+@import './layotus/hero-section';
+
+/* advengest-section */
+@import './layotus/advengest-section';
+
+/* tradision-section */
+@import './layotus/traditions-section';
+
+/* chef-section */
+@import './layotus/chef-section';
+
+// chefs-card
+@import './layotus/chefs-card';
+
+/* formats-section */
+@import './layotus/formats-section';
+
+// format-card
+@import './layotus/format-card';
+
+/* carousel */
+@import './components/carousel';
+
+// pagination
+@import './components/pagination';
+
+/* contact-section */
+@import './layotus/contact-section';
+
+/* footer-section */
+@import './layotus/footer-section';
+
+/* modal.window */
+@import './components/modal.window';
+
+/* form */
+@import './components/input';

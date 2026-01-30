@@ -1,0 +1,102 @@
+.footer {
+    padding: 32px 0;
+    position: relative;
+    background-color: var(--color-secondary-dark);
+    background-image: url(/images/footer-fon.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    &::before,
+    &::after {
+        position: absolute;
+        background-repeat: no-repeat;
+        content: "";
+    }
+    
+    &::before {
+        bottom: 0;
+        width: 180px;
+        height: 120px;
+        left: -30px;
+        background-image: url(/images/багет\ левый.png);
+    }
+    
+    &::after {
+        width: 380px;
+        height: 190px;
+        right: -255px;
+        bottom: 53px;
+        background-image: url(/images/багет\ правый.png);
+        transform: rotate(302deg);
+    }
+    
+    &__container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        @media screen and (min-width: $bp-tablet) {
+                flex-direction: row;
+        }
+    }
+
+    &__nav,
+    &__address {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+
+        @media screen and (min-width: $bp-tablet) {
+            flex-direction: row;
+            flex-basis: 50%;
+            text-align: left;
+        }
+    }
+
+    &__logo,
+    &__menu {
+        flex-grow: 1;
+    }
+
+    &__address-list,
+    &__address-info {
+        flex-grow: 1;
+    }
+
+    &__address-link {
+        color: var(--color-primary-light);
+        font-size: 16px;
+        font-weight: 300;
+        text-decoration: none;
+    }
+
+    &__address-link:hover {
+        color: var(--color-brand-normal);
+    }
+
+    &__address-copyrightpolit {
+        color: var(--color-primary-light);
+        font-size: 16px;
+        font-weight: 300;
+        text-decoration: none;
+    }
+    
+    &__address-copyrightpolit:hover {
+        color: var(--color-brand-normal);
+    }
+    
+    &__address-icon {
+        fill: var(--color-primary-light);
+    }
+    
+    &__address-icon:hover {
+        fill: var(--color-brand-normal);
+    }
+    
+    &__address-copyright {
+        font-size: 14px;
+        color: var(--color-primary-light);
+    }
+}
